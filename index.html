@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div>
+    <fieldset >
+           <legend>Login Form</legend>
+            <div>
+                <label >First Name:</label>
+                <span class="for-f-n">Invalid Input</span>
+                <input type="text"placeholder="Enter Your First Name......" class="First-name  js-firstname " onkeydown="first_name()" >
+            </div>
+                <div>
+                    <label >Last Name:</label>
+                    <span class="for-l-n">Invalid Input</span>
+                    <input type="text"placeholder="Enter Your Last Name....."class="last-name js-lastname" onkeydown="last_name()">
+                </div>
+              
+                <div>
+                    <label >Phone Number:</label>
+                    <span class="for-p-n">Invalid Input</span>
+                    <input type="number"placeholder="Enter Your Phone Number...."class="Phone-number  js-Phonenumber" onkeydown="Phone_number()" >
+                </div>
+              
+
+                <div>
+                    <label>Password:</label>
+                    <span class="for-p-1">Invalid Input</span>
+                    <input type="text" placeholder="Enter Your Password....."class="Password-1  js-password1" onkeydown="pass_word1()">
+                </div>
+              
+
+                <div>
+                    <label >Repeat Password:</label>
+                    <span class="for-p-2">Invalid Input</span>
+                    <input type="text"placeholder="Repeat Your Pasword...."class="Password-2  js-password2" onkeydown="pass_word2()">
+                </div>
+               
+                <div>
+                    <span class="for-validate">Invalid Input</span>
+                    <button class="Sign-it  js-submit" onclick="validate()">Sign Up</button>
+                </div>
+              
+    </fieldset>
+  </div>
+
+                <script src="form.js"></script>
+</body>
+</html>

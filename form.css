@@ -1,0 +1,43 @@
+fieldset{
+    width: 500px;
+    padding: 10px 20px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+legend{
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px 30px;
+    background: linear-gradient(red,blue,black) ;
+    color: aliceblue;
+    font-size: 30px;
+}
+.First-name, .last-name,.Phone-number,.Password-1, .Password-2{
+    width: 100%;
+    padding: 10px 5px;
+    margin: 10px 0px;
+    border-radius: 10px;
+}
+.Sign-it{
+padding: 10px 50px;
+margin: 10px 200px;
+cursor: pointer;
+border-radius: 10px;
+outline: none;
+border: none;
+background: linear-gradient(red,blue,black) ;
+color: aliceblue;
+}
+.sign-it :hover{
+    background: radial-gradient(blue red yellow );
+
+}
+label{
+    font-size: 17px;
+    font-weight: bold;
+}
+div span{
+    float: right;
+    font-size: 17px;
+    opacity: 0;
+}
